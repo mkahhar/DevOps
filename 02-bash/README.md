@@ -1,34 +1,55 @@
-# 02 - Bash Scripting
+# Bash Scripting
 
-Automate everything. Bash scripting turns repetitive tasks into one-click solutions.
+## Overview
 
-## What You'll Learn
+This module covers Bash scripting fundamentals and how Bash
+can be used to automate repetitive tasks, manage files,
+handle errors and monitor Linux systems.
 
-- Variables and data types
-- Conditionals (if/else)
-- Loops (for, while)
+## Topics Covered
+
+- Bash scripting fundamentals
+- Variables and arrays
+- User input and positional parameters
+- Arithmetic operations
+- Conditional statements
+- Loops, break and continue
 - Functions
-- Input/output handling
-- Error handling
-- Script best practices
+- Input validation and sanitisation
+- Error handling and exit codes
+- Script debugging
+- Environment variables and PATH
+- File operations
+- Checksums
+- Practical automation
 
-## Folder Structure
+## Revision Notes
 
-```
-02-bash/
-├── notes/       # Your notes from lessons
-├── labs/        # Completed lab exercises
-└── projects/    # Hands-on projects
-```
+Summarised notes covering the key concepts, commands and
+techniques learned throughout the Bash module.
 
-## Suggested Projects
+[View Bash Revision Notes](notes/)
 
-- [ ] Build a deployment script
-- [ ] Create a health check script for services
-- [ ] Automate log cleanup with retention policies
-- [ ] Build a CLI menu system
+## Practical Labs
 
-## Resources
+### Battle Bash Arena
 
-- [Bash Reference Manual](https://www.gnu.org/software/bash/manual/)
-- [ShellCheck](https://www.shellcheck.net/) – Lint your scripts
+A series of practical Bash scripting challenges designed
+to reinforce scripting concepts through hands-on exercises.
+
+[View Battle Bash Arena Labs](labs/)
+
+## Projects
+
+Five practical Bash scripting assignments completed during
+the CoderCo DevOps Academy Bash module.
+
+| Project | Description |
+| --- | --- |
+| Basic Arithmetic Calculator | Arithmetic operations and division-by-zero handling |
+| File Operations Script | Automated file and directory creation |
+| File Checker with Permissions | File validation and permission checks |
+| Backup Script | Automated timestamped backups of text files |
+| System Monitor Script | Resource monitoring and timestamped logging |
+
+[View Bash Projects](projects/)
