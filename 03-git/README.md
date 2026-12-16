@@ -1,47 +1,58 @@
-# 03 - Git
+# Git & Version Control
 
-Version control is a non-negotiable skill. Every company uses Git.
+## Overview
 
-## What You'll Learn
+This module covers Git fundamentals, version control,
+repository management, branching, collaboration and
+security best practices.
 
-- Repository basics (init, clone)
-- Staging and committing
+I developed an understanding of how Git works internally
+and how it is used within software development and
+DevOps environments.
+
+## Topics Covered
+
+- Git and distributed version control
+- Git internal architecture and objects
+- Working directory, staging area and repository
+- Git configuration and SSH authentication
+- Local and remote repositories
 - Branching and merging
-- Handling merge conflicts
-- Working with remotes
-- Git workflows (GitFlow, trunk-based)
-- Collaboration with PRs
+- Merge conflict resolution
+- Rebasing and squashing
+- Git stash
+- Reset, revert and restore
+- Cherry-picking and amending commits
+- Forks and pull requests
+- Git workflows and collaboration
+- Git security and secrets management
+- Pre-commit hooks and automation
 
-## Folder Structure
+## Revision Notes
 
-```
-03-git/
-├── notes/       # Your notes from lessons
-├── labs/        # Completed lab exercises
-└── projects/    # Hands-on projects
-```
+My revision notes cover key concepts, essential commands,
+practical examples and lessons learned throughout the module.
 
-## Suggested Projects
+[View Git Revision Notes](notes/)
 
-- [ ] Create a repo with a proper branching strategy
-- [ ] Simulate and resolve merge conflicts
-- [ ] Set up branch protection rules
-- [ ] Create a PR template
+## Skills Developed
 
-## Key Commands
+- Managing local and remote Git repositories
+- Tracking and reviewing changes
+- Creating and managing branches
+- Resolving merge conflicts
+- Managing and recovering commit history
+- Understanding collaborative Git workflows
+- Applying Git security best practices
+- Understanding automated pre-commit checks
 
-```bash
-git status          # Check current state
-git add .           # Stage changes
-git commit -m ""    # Commit with message
-git push            # Push to remote
-git pull            # Pull from remote
-git branch          # List branches
-git checkout -b     # Create and switch branch
-git merge           # Merge branches
-```
+## Practical Application
 
-## Resources
+I have applied the knowledge gained throughout this module
+to managing this DevOps learning repository, including:
 
-- [Git Documentation](https://git-scm.com/doc)
-- [GitHub Flow](https://docs.github.com/en/get-started/quickstart/github-flow)
+- Organising module documentation
+- Staging and reviewing changes
+- Writing descriptive commit messages
+- Pushing local commits to GitHub
+- Maintaining a structured learning portfolio
