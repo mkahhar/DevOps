@@ -1,32 +1,41 @@
 # 01 - Linux Fundamentals
 
-Linux is the foundation of DevOps. Most servers, containers, and cloud infrastructure run on Linux.
+## Overview
 
-## What You'll Learn
+This module covers the Linux fundamentals learned as part of CoderCo DevOps Academy, combining theoretical knowledge with hands-on command-line exercises.
 
-- Navigating the file system
+## Topics Covered
+
+- Linux fundamentals and filesystem structure
+- File and directory management
+- Searching and text processing
+- User and group management
 - File permissions and ownership
-- Users and groups
-- Process management
+- Elevating privileges
 - Package management
-- Essential commands
+- Environment variables
+- Process management
+- Shells and command execution
+- Standard streams, pipes and redirection
+- Aliases and shortcuts
+- SSH and remote server access
+- Networking basics
 
-## Folder Structure
+## Module Contents
 
-```
-01-linux/
-├── notes/       # Your notes from lessons
-├── labs/        # Completed lab exercises
-└── projects/    # Hands-on projects
-```
+### [Revision Notes](notes/README.md)
 
-## Suggested Projects
+A summary of the Linux concepts, commands and practical examples covered throughout the module.
 
-- [ ] Create a system info script that displays OS, memory, disk usage
-- [ ] Set up a new user with specific permissions
-- [ ] Write a log rotation script
+### [Practical Labs – OverTheWire Bandit](labs/README.md)
 
-## Resources
+Hands-on Linux challenges covering Level 0 through Level 15, including:
 
-- [Linux Command Cheat Sheet](https://github.com/coderco-learning/dotfiles)
-- Man pages: `man <command>`
+- File navigation and searching
+- Text filtering and processing
+- Encoding and decoding
+- File compression and extraction
+- SSH key authentication
+- Network communication using Netcat and OpenSSL
+
+Includes commands used, key learning points, challenges encountered and screenshots.
